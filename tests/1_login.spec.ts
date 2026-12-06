@@ -17,6 +17,7 @@ test('Deve realizar o login com sucesso', async ({ page }) => {
     }
     await loginPage.login(username, password)
     await expect(page).toHaveURL(/inventory/)
+    
 });
 
 test(' (Senha Inválida) - Não deve realizar o login com sucesso', async({page}) => {
